@@ -4,6 +4,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import type { Gadget } from "../../../../model/gadget";
+import {data} from "autoprefixer";
+import {error} from "next/dist/build/output/log";
 
 const API = "https://my-json-server.typicode.com/training-api/next-course-gadgets/gadgets";
 
